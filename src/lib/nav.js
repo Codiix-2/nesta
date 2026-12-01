@@ -4,10 +4,9 @@ import { jobs } from "@/content/jobs";
 /**
  * The header navigation, derived from the content rather than hand-maintained.
  *
- * Kept deliberately short. "A la carte" is not here: it is reached from the
- * menu page itself, through a switch between the two, because that choice only
- * matters once a guest is already looking at the food. The page still exists at
- * its own URL and is still in the sitemap.
+ * Kept deliberately short. "A la carte" is not here and has no page of its own
+ * any more: the carte is one tab of the switch on `/menu`, and the old URL
+ * redirects there.
  *
  * Two further entries are conditional, so the header shrinks on its own instead
  * of listing pages that have nothing behind them:
@@ -50,7 +49,6 @@ export function allRoutes() {
   return [
     "/",
     ...navItems().map((item) => item.href),
-    "/a-la-carte",
     // Each open vacancy has its own page, and that is the one worth indexing.
     ...jobs.map((job) => `/jobs/${job.slug}`),
     "/reserveren",

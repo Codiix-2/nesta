@@ -14,7 +14,9 @@ import { RESERVE_HREF } from "@/lib/nav";
  * The set menu and the a la carte list, on one panel, switched in place.
  *
  * A guest deciding where to eat wants to compare the two, and sending them to
- * two separate pages to do it loses most of them. Both are in the markup from
+ * two separate pages to do it loses most of them. Used on the home page as a
+ * teaser and on `/menu` as the page's own content, where `showFullLink` is off
+ * because the link would point at the page the visitor is already reading. Both are in the markup from
  * the start, so switching is instant and the hidden panel is still in the HTML
  * for search engines; `hidden` on the inactive panel keeps it out of the
  * accessibility tree and out of tab order.
@@ -103,14 +105,14 @@ function Carte({ locale, dict }) {
   );
 }
 
-export default function MenuSwitch({ locale, dict }) {
+export default function MenuSwitch({ locale, dict, showFullLink = true }) {
   const [active, setActive] = useState("menu");
   const tabsRef = useRef([]);
   const id = useId();
 
   const tabs = [
     { key: "menu", label: dict.nav.menu, href: "/menu" },
-    { key: "carte", label: dict.nav.carte, href: "/a-la-carte" },
+    { key: "carte", label: dict.nav.carte, href: "/menu" },
   ];
 
   function onKeyDown(event) {
@@ -209,9 +211,11 @@ export default function MenuSwitch({ locale, dict }) {
           {dict.common.reserveTable}
           <Icon name="arrowRight" size={15} />
         </Link>
-        <Link href={localePath(locale, current.href)} className="btn btn-outline">
-          {dict.home.menuSwitchFull}
-        </Link>
+        {showFullLink ? (
+          <Link href={localePath(locale, current.href)} className="btn btn-outline">
+            {dict.home.menuSwitchFull}
+          </Link>
+        ) : null}
       </div>
 
       <p className="text-slate/75 mt-8 text-center text-xs leading-relaxed">
