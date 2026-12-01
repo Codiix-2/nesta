@@ -1,0 +1,32 @@
+{
+  "name": "nesta-style",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NESTA, fine dining & lifestyle in Sint-Pieters-Leeuw",
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "images": "node scripts/optimize-images.mjs",
+    "format": "prettier --write \"src/**/*.{js,jsx,json,css}\" \"scripts/*.mjs\"",
+    "format:check": "prettier --check \"src/**/*.{js,jsx,json,css}\" \"scripts/*.mjs\""
+  },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.4",
+    "prettier": "^3.10.1",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "sharp": "^0.34.3",
+    "tailwindcss": "^4.1.13"
+  }
+}

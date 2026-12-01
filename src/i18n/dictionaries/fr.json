@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "home": {
+      "title": "NESTA | Fine dining & lifestyle à Sint-Pieters-Leeuw",
+      "description": "Une cuisine pure et de beaux vins italiens, chez Griet & Kayes. Guide MICHELIN 2025 et 14/20 au Gault&Millau. Réservez votre table à Sint-Pieters-Leeuw."
+    },
+    "menu": {
+      "title": "Menu | NESTA",
+      "description": "Notre menu de saison en 4 ou 5 services, avec ou sans accord mets-vins. Renouvelé toutes les six semaines."
+    },
+    "carte": {
+      "title": "À la carte | NESTA",
+      "description": "Antipasti, secondi et dolci à la carte chez NESTA à Sint-Pieters-Leeuw."
+    },
+    "christmas": {
+      "title": "Noël 2026 | Take-out & déjeuner | NESTA",
+      "description": "Menu de Noël à emporter le 24/12 et déjeuner de Noël sur place le 25/12. Découvrez les plats et réservez."
+    },
+    "events": {
+      "title": "Événements | NESTA",
+      "description": "Cena Italiana, fêtes de fin d'année et événements privés dès 15 personnes, les mardis et mercredis."
+    },
+    "boutique": {
+      "title": "Boutique | NESTA",
+      "description": "Design et accessoires lifestyle : Pascale Naessens, Serax, ONNO, Vincent van Duysen et bien d'autres, à découvrir en boutique."
+    },
+    "jobs": {
+      "title": "Emplois | NESTA",
+      "description": "Travailler chez NESTA. Nous recherchons un sous-chef pour notre cuisine à partir de janvier."
+    },
+    "contact": {
+      "title": "Contact | NESTA",
+      "description": "Bergensesteenweg 500, 1600 Sint-Pieters-Leeuw. Appelez le 02 361 34 66 ou écrivez-nous."
+    },
+    "reserve": {
+      "title": "Réserver | NESTA",
+      "description": "Réservez votre table en ligne chez NESTA à Sint-Pieters-Leeuw."
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "menu": "Menu",
+    "carte": "À la carte",
+    "christmas": "Noël '26",
+    "events": "Événements",
+    "boutique": "Boutique",
+    "jobs": "Emplois",
+    "contact": "Contact",
+    "reserve": "Réserver",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "language": "Langue",
+    "skipToContent": "Aller au contenu"
+  },
+  "common": {
+    "readMore": "En savoir plus",
+    "discover": "Découvrir",
+    "viewMenu": "Voir le menu",
+    "viewAll": "Tout voir",
+    "reserveTable": "Réserver une table",
+    "callUs": "Appelez-nous",
+    "mailUs": "Écrivez-nous",
+    "perPerson": "p.p.",
+    "allergens": "Tous nos plats peuvent contenir des allergènes. Prévenez-nous à l'avance de ce dont nous devons tenir compte.",
+    "openingHours": "Heures d'ouverture",
+    "address": "Adresse",
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "route": "Itinéraire",
+    "backHome": "Retour à l'accueil",
+    "loading": "Chargement…"
+  },
+  "days": {
+    "1": "lundi",
+    "2": "mardi",
+    "3": "mercredi",
+    "4": "jeudi",
+    "5": "vendredi",
+    "6": "samedi",
+    "7": "dimanche",
+    "to": "au"
+  },
+  "hours": {
+    "lunch": "Déjeuner",
+    "dinner": "Dîner",
+    "boutique": "Boutique",
+    "boutiqueNote": "Boutique sur rendez-vous",
+    "closedNote": "Fermé le dimanche et le lundi."
+  },
+  "home": {
+    "heroEyebrow": "Food & lifestyle",
+    "heroTitle": "Restaurant & Boutique.\nDeux passions sous un même toit.",
+    "heroSub": "Une cuisine pure, de beaux vins italiens et un accueil qui a le goût du retour à la maison.",
+    "heroCtaReserve": "Réserver votre table",
+    "heroCtaMenu": "Voir le menu",
+    "welcomeEyebrow": "Bienvenue chez NESTA",
+    "welcomeTitle": "Nous sommes Griet & Kayes",
+    "welcomeBody": [
+      "Depuis plus de vingt ans, nous recevons nos hôtes chez NESTA avec cœur et âme. Vous venez y savourer une cuisine pure, accompagnée de très beaux vins italiens.",
+      "Que vous veniez déjeuner ou dîner, dans un cadre personnel ou professionnel : nous vous promettons une expérience culinaire inoubliable.",
+      "Au-delà du restaurant, NESTA incarne aussi notre passion pour le lifestyle contemporain. Notre boutique propose du design et des accessoires qui allient originalité et durabilité.",
+      "Nous espérons vous accueillir très bientôt."
+    ],
+    "welcomeSignature": "Griet & Kayes",
+    "restaurantTitle": "Notre restaurant",
+    "restaurantBody": "Dîner chez NESTA, c'est dîner chez Griet et Kayes. Chaleureux et authentique, accueillant et sympathique. Légèrement formel, et pourtant toujours avec le sourire. Sa créativité en cuisine s'accorde parfaitement à sa joie de vivre en salle.",
+    "boutiqueTitle": "Notre boutique",
+    "boutiqueBody": "Découvrez les collections de Pascale Naessens, Bea Mombers, Vincent van Duysen, ONNO, Ottolenghi, Dutchdeluxes, Ezcaray et Andrée Jardin, entre autres. Une large sélection de pièces uniques qui font de votre maison un nid.",
+    "boutiqueCta": "Voir la boutique",
+    "galleryEyebrow": "À table",
+    "galleryTitle": "Le menu et la carte",
+    "galleryBody": "Choisissez ci-dessous entre notre menu de saison et la carte. Les deux se renouvellent toutes les six semaines, au rythme de ce que le marché offre de plus beau cette semaine-là.",
+    "eventsTeaserEyebrow": "Événements",
+    "eventsTeaserTitle": "Votre groupe, notre salle",
+    "eventsTeaserBody": "Les mardis et mercredis, nous accueillons les groupes dès 15 personnes. Nous composons le menu autour de vos envies et de votre budget.",
+    "eventsTeaserCta": "Voir les événements",
+    "awardsTitle": "Reconnu par",
+    "menuSwitchLabel": "Choisissez entre le menu et la carte",
+    "menuSwitchFull": "Voir la carte complète"
+  },
+  "menu": {
+    "eyebrow": "Menu",
+    "title": "Le menu",
+    "intro": "Un menu de saison renouvelé toutes les six semaines. Choisissez quatre ou cinq services, avec ou sans accord mets-vins.",
+    "updatedPrefix": "Menu valable à partir du",
+    "lunchTitle": "Menu du midi",
+    "lunchBody": "Deux services selon le marché, du mardi au vendredi entre 12h00 et 14h00.",
+    "withWine": "avec accord mets-vins",
+    "courses": "services",
+    "extrasTitle": "Suppléments",
+    "reserveCta": "Réserver maintenant",
+    "withoutWine": "Sans vin",
+    "priceTableCaption": "Prix par personne"
+  },
+  "carte": {
+    "eyebrow": "À la carte",
+    "title": "À la carte",
+    "intro": "En plus du menu, vous pouvez également manger à la carte. Notre carte suit les mêmes saisons et se renouvelle avec le menu.",
+    "note": "Maximum 3 plats principaux différents par table."
+  },
+  "christmas": {
+    "eyebrow": "Noël 2026",
+    "title": "Noël chez NESTA",
+    "intro": "Deux façons de passer les fêtes : notre menu de Noël chez vous le 24 décembre, ou le déjeuner de Noël à notre table le 25 décembre.",
+    "takeoutBadge": "À emporter",
+    "dineinBadge": "Sur place",
+    "pickupTitle": "Retrait",
+    "orderByTitle": "Commandes jusqu'au",
+    "seatingTitle": "À table",
+    "orderTakeout": "Commander à emporter 24/12",
+    "reserveLunch": "Réserver le déjeuner 25/12",
+    "practicalTitle": "Pratique",
+    "questionsTitle": "Une question ?",
+    "questionsBody": "Appelez-nous ou écrivez-nous. Nous vous aidons volontiers pour les allergènes, les quantités ou une suggestion de vin."
+  },
+  "events": {
+    "eyebrow": "Événements",
+    "title": "Moments d'exception",
+    "intro": "NESTA organise régulièrement des événements uniques et met l'ensemble de la maison à la disposition de votre groupe.",
+    "upcomingTitle": "À l'agenda",
+    "upcomingIntro": "Suivez-nous sur les réseaux sociaux pour les dernières nouvelles.",
+    "privateTitle": "Événements privés",
+    "privateLead": "Les mardis et mercredis, nous accueillons les groupes dès 15 personnes.",
+    "privateBody": "Ces jours-là, la maison est exclusivement à vous. Le menu est écrit sur mesure : vous nous dites vos envies et votre budget, nous composons un menu autour de cela. D'un déjeuner trois services à un walking dinner avec apéritif sur la terrasse.",
+    "menuBudgetTitle": "Un menu à la mesure de votre budget",
+    "menuBudgetBody": "Il n'y a pas de formule fixe. Nous partons de ce que vous avez en tête : le nombre de services, les vins, le moment de la journée. Nous vous proposons ensuite un menu qui tient dans votre budget.",
+    "capacityTitle": "Capacité",
+    "capacityInside": "{n} personnes à l'intérieur",
+    "capacityTerrace": "{n} places assises en terrasse",
+    "capacityStanding": "plus de {n} invités debout",
+    "capacityExtra": "Grand parking, un espace vert où les enfants peuvent jouer et un lieu de réception séparé.",
+    "requestTitle": "Demandez votre date",
+    "requestBody": "Dites-nous quand, pour combien de personnes et ce que vous imaginez. Nous revenons vers vous avec une proposition dans les deux jours ouvrables.",
+    "requestCta": "Demander un événement",
+    "ideaTitle": "Vous avez une idée ?",
+    "ideaBody": "Vous pensez à un événement dans lequel NESTA pourrait jouer un rôle ? Faites-le nous savoir.",
+    "guestsLabel": "personnes"
+  },
+  "boutique": {
+    "eyebrow": "Boutique",
+    "title": "La boutique",
+    "intro": "Du design et des accessoires lifestyle qui allient originalité et durabilité. Une large sélection de pièces uniques qui font de votre maison un nid.",
+    "noShopTitle": "Une vitrine, pas une boutique en ligne",
+    "noShopBody": "Les commandes en ligne ne sont pas possibles ici. Cette page vous montre ce qui vous attend en magasin. Passez pendant les heures d'ouverture du restaurant, ou prenez rendez-vous au {phone}. Nous prendrons tout le temps qu'il faut.",
+    "brandsTitle": "Marques",
+    "brandsIntro": "Une sélection des maisons que nous proposons.",
+    "categoriesTitle": "En magasin",
+    "categoriesIntro": "De la vaisselle aux braseros : voici ce que vous trouverez chez nous.",
+    "visitTitle": "Passez nous voir",
+    "visitBody": "La boutique est ouverte pendant les heures d'ouverture du restaurant, et sur rendez-vous.",
+    "appointmentCta": "Prendre rendez-vous",
+    "giftTitle": "Chèque-cadeau",
+    "giftBody": "Un chèque-cadeau pour le restaurant ou la boutique : disponible en magasin ou par téléphone.",
+    "priceFrom": "à partir de"
+  },
+  "jobs": {
+    "eyebrow": "Emplois",
+    "title": "Travailler chez NESTA",
+    "intro": "Une petite équipe, une cuisine ouverte et des hôtes qui reviennent. Travailler chez NESTA, c'est travailler aux côtés de Griet et Kayes, au plus près de l'assiette.",
+    "openTitle": "Postes ouverts",
+    "aboutTitle": "Ce que vous trouverez chez nous",
+    "perks": [
+      "Un menu qui change toutes les six semaines, donc jamais de routine",
+      "Jours de fermeture fixes le dimanche et le lundi",
+      "Une petite équipe sans théâtre hiérarchique",
+      "De la place pour vos propres idées à la carte",
+      "Une rémunération correcte selon l'expérience, sous contrat salarié"
+    ],
+    "applyTitle": "Postuler",
+    "applyBody": "Envoyez votre CV et une courte motivation à {email}, ou appelez Griet au {phone}. Nous vous inviterons volontiers pour un entretien et un shift d'essai.",
+    "applyCta": "Postuler par e-mail",
+    "profileTitle": "Profil",
+    "offerTitle": "Ce que nous offrons",
+    "tasksTitle": "Missions",
+    "startsTitle": "Date d'entrée",
+    "contractTitle": "Contrat",
+    "hoursTitle": "Horaire",
+    "viewVacancy": "Voir l'offre",
+    "backToJobs": "Toutes les offres",
+    "vacancySince": "Publiée le"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contact",
+    "intro": "Une question sur une réservation, un événement ou la boutique ? Appelez-nous, écrivez-nous ou utilisez le formulaire ci-dessous.",
+    "reserveNoteTitle": "Réserver une table ?",
+    "reserveNoteBody": "Le plus rapide est de passer par notre système de réservation en ligne.",
+    "formTitle": "Écrivez-nous",
+    "parkingTitle": "Parking",
+    "parkingBody": "Grand parking privé devant la maison.",
+    "form": {
+      "name": "Nom",
+      "email": "Adresse e-mail",
+      "phone": "Téléphone",
+      "phoneOptional": "Téléphone (facultatif)",
+      "subject": "Objet",
+      "subjectOptions": {
+        "reservation": "Réservation",
+        "event": "Événement ou groupe",
+        "boutique": "Boutique",
+        "job": "Candidature",
+        "other": "Autre chose"
+      },
+      "guests": "Nombre de personnes",
+      "date": "Date souhaitée",
+      "message": "Votre message",
+      "consent": "J'accepte que NESTA utilise mes données pour répondre à cette question.",
+      "submit": "Envoyer le message",
+      "sending": "Envoi…",
+      "successTitle": "Message envoyé",
+      "successBody": "Merci. Nous revenons vers vous dans les deux jours ouvrables.",
+      "errorTitle": "Un problème est survenu",
+      "errorBody": "Votre message n'a pas pu être envoyé. Réessayez ou appelez-nous au {phone}.",
+      "required": "Ce champ est obligatoire",
+      "invalidEmail": "Indiquez une adresse e-mail valide",
+      "tooShort": "Un peu plus de détails, s'il vous plaît",
+      "spam": "Votre message a été identifié comme spam. Appelez-nous au {phone}.",
+      "rateLimited": "Vous venez d'envoyer un message. Réessayez dans quelques minutes.",
+      "antiSpamNote": "Ce formulaire est protégé contre le spam."
+    }
+  },
+  "reserve": {
+    "eyebrow": "Réserver",
+    "title": "Réservez votre table",
+    "intro": "Choisissez votre jour, votre heure et le nombre de personnes. Vous recevez une confirmation immédiate par e-mail.",
+    "widgetFallbackTitle": "Le module de réservation ne charge pas ?",
+    "widgetFallbackBody": "Ouvrez le formulaire de réservation dans une nouvelle fenêtre, ou appelez-nous au {phone}.",
+    "widgetFallbackCta": "Ouvrir la page de réservation",
+    "groupsTitle": "Dès 15 personnes",
+    "groupsBody": "Pour les groupes plus importants, nous travaillons avec un menu sur mesure. Contactez-nous, y compris les mardis et mercredis.",
+    "groupsCta": "Demander pour un groupe",
+    "byPhoneTitle": "Plutôt par téléphone",
+    "byPhoneBody": "Appelez-nous pendant les heures d'ouverture au {phone}."
+  },
+  "reviews": {
+    "eyebrow": "Avis",
+    "title": "Ce que disent nos hôtes",
+    "ratingLine": "{rating} sur 5, sur la base de {count} avis Google",
+    "sourceGoogle": "Avis Google",
+    "leaveTitle": "Vous avez dîné chez nous ?",
+    "leaveBody": "Un avis sur Google nous aide énormément, et aide le prochain hôte à choisir. Cela prend trente secondes.",
+    "leaveCta": "Laisser un avis Google",
+    "allCta": "Tous les avis sur Google",
+    "unavailable": "Les avis ne peuvent pas être chargés pour le moment. Consultez-les directement sur Google."
+  },
+  "newsletter": {
+    "eyebrow": "Newsletter",
+    "title": "Restez informé",
+    "body": "Quelques e-mails par an : le nouveau menu, une Cena Italiana ou la carte de Noël. Rien de plus.",
+    "placeholder": "votre@adresse.be",
+    "namePlaceholder": "Nom (facultatif)",
+    "submit": "S'inscrire",
+    "sending": "Inscription…",
+    "successTitle": "Presque terminé",
+    "successBody": "Nous vous avons envoyé un e-mail pour confirmer votre inscription.",
+    "error": "L'inscription a échoué. Réessayez plus tard.",
+    "invalidEmail": "Indiquez une adresse e-mail valide",
+    "alreadySubscribed": "Cette adresse est déjà inscrite.",
+    "consent": "Vous pouvez vous désinscrire en un clic. Nous ne partageons votre adresse avec personne.",
+    "languageLabel": "Langue de la newsletter"
+  },
+  "footer": {
+    "info": "Informations",
+    "vat": "BCE",
+    "terms": "Conditions générales",
+    "privacy": "Politique de confidentialité et cookies",
+    "rights": "Tous droits réservés",
+    "followUs": "Suivez-nous",
+    "navTitle": "Découvrir",
+    "builtBy": "Site web par"
+  },
+  "notFound": {
+    "title": "Cette page n'existe pas",
+    "body": "La page que vous cherchiez a été déplacée ou n'existe plus."
+  }
+}

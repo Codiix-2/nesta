@@ -1,0 +1,15 @@
+# Normalise line endings so a checkout on Windows does not rewrite every file.
+* text=auto eol=lf
+
+# Binary assets: never diff, never convert.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico  binary
+*.woff  binary
+*.woff2 binary
+
+# Keep generated lockfiles out of diffs and out of language statistics.
+package-lock.json  -diff linguist-generated=true

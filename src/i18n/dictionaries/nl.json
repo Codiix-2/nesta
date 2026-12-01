@@ -1,0 +1,316 @@
+{
+  "meta": {
+    "home": {
+      "title": "NESTA | Fine dining & lifestyle in Sint-Pieters-Leeuw",
+      "description": "Pure gerechten en Italiaanse wijnen bij Griet & Kayes. Guide MICHELIN 2025 en 14/20 bij Gault&Millau. Reserveer uw tafel in Sint-Pieters-Leeuw."
+    },
+    "menu": {
+      "title": "Menu | NESTA",
+      "description": "Ons seizoensmenu in 4 of 5 gangen, met of zonder wijnarrangement. Elke zes weken nieuw."
+    },
+    "carte": {
+      "title": "À la carte | NESTA",
+      "description": "Antipasti, secondi en dolci à la carte bij NESTA in Sint-Pieters-Leeuw."
+    },
+    "christmas": {
+      "title": "Kerst 2026 | Take-out & lunch-in | NESTA",
+      "description": "Kerstmenu take-out op 24/12 en kerstlunch dine-in op 25/12. Bekijk de gerechten en reserveer."
+    },
+    "events": {
+      "title": "Evenementen | NESTA",
+      "description": "Cena Italiana, kerstdagen en privé-evenementen vanaf 15 personen op dinsdag en woensdag."
+    },
+    "boutique": {
+      "title": "Boutique | NESTA",
+      "description": "Design en lifestyle accessoires van Pascale Naessens, Serax, ONNO, Vincent van Duysen en meer. Te bekijken in onze winkel."
+    },
+    "jobs": {
+      "title": "Vacatures | NESTA",
+      "description": "Werken bij NESTA. Wij zoeken vanaf januari een sous-chef voor onze keuken."
+    },
+    "contact": {
+      "title": "Contact | NESTA",
+      "description": "Bergensesteenweg 500, 1600 Sint-Pieters-Leeuw. Bel 02 361 34 66 of stuur ons een bericht."
+    },
+    "reserve": {
+      "title": "Reserveren | NESTA",
+      "description": "Reserveer online uw tafel bij NESTA in Sint-Pieters-Leeuw."
+    }
+  },
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "carte": "À la carte",
+    "christmas": "Kerst '26",
+    "events": "Evenementen",
+    "boutique": "Boutique",
+    "jobs": "Jobs",
+    "contact": "Contact",
+    "reserve": "Reserveer",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "language": "Taal",
+    "skipToContent": "Ga naar de inhoud"
+  },
+  "common": {
+    "readMore": "Lees meer",
+    "discover": "Ontdek",
+    "viewMenu": "Bekijk het menu",
+    "viewAll": "Bekijk alles",
+    "reserveTable": "Reserveer een tafel",
+    "callUs": "Bel ons",
+    "mailUs": "Mail ons",
+    "perPerson": "p.p.",
+    "allergens": "Al onze gerechten kunnen allergenen bevatten. Laat ons vooraf weten waar wij rekening mee moeten houden.",
+    "openingHours": "Openingsuren",
+    "address": "Adres",
+    "phone": "Telefoon",
+    "email": "E-mail",
+    "route": "Route",
+    "backHome": "Terug naar home",
+    "loading": "Laden…"
+  },
+  "days": {
+    "1": "maandag",
+    "2": "dinsdag",
+    "3": "woensdag",
+    "4": "donderdag",
+    "5": "vrijdag",
+    "6": "zaterdag",
+    "7": "zondag",
+    "to": "t.e.m."
+  },
+  "hours": {
+    "lunch": "Lunch",
+    "dinner": "Diner",
+    "boutique": "Boutique",
+    "boutiqueNote": "Boutique op afspraak",
+    "closedNote": "Maandag en zondag gesloten."
+  },
+  "home": {
+    "heroEyebrow": "Food & lifestyle",
+    "heroTitle": "Restaurant & Boutique.\nTwee passies onder één dak.",
+    "heroSub": "Pure gerechten, Italiaanse wijnen en een onthaal dat aanvoelt als thuiskomen.",
+    "heroCtaReserve": "Reserveer uw tafel",
+    "heroCtaMenu": "Bekijk het menu",
+    "welcomeEyebrow": "Welkom bij NESTA",
+    "welcomeTitle": "Wij zijn Griet & Kayes",
+    "welcomeBody": [
+      "Al meer dan twintig jaar ontvangen wij onze gasten bij NESTA met hart en ziel. Bij ons komt u genieten van pure gerechten in combinatie met heerlijke Italiaanse wijnen.",
+      "Of u nu komt lunchen of dineren, in een persoonlijke of professionele setting: wij beloven u een onvergetelijke culinaire ervaring.",
+      "Naast ons restaurant belichaamt NESTA ook onze passie voor moderne lifestyle. Onze boutique biedt design en accessoires die originaliteit combineren met duurzaamheid.",
+      "Wij hopen u zeer binnenkort te verwelkomen."
+    ],
+    "welcomeSignature": "Griet & Kayes",
+    "restaurantTitle": "Ons restaurant",
+    "restaurantBody": "Dineren bij NESTA is als dineren bij Griet en Kayes thuis. Gemoedelijk en authentiek, gastvrij en sympathiek. Lichtjes formeel, en toch met de kwinkslag. Zijn creativiteit in de keuken past perfect bij haar jovialiteit in de zaal.",
+    "boutiqueTitle": "Onze boutique",
+    "boutiqueBody": "Ontdek de collecties van onder meer Pascale Naessens, Bea Mombers, Vincent van Duysen, ONNO, Ottolenghi, Dutchdeluxes, Ezcaray en Andrée Jardin. Een ruim aanbod van unieke artikels die van uw huis een warm nest maken.",
+    "boutiqueCta": "Bekijk de boutique",
+    "galleryEyebrow": "Aan tafel",
+    "galleryTitle": "Het menu en de kaart",
+    "galleryBody": "Kies hieronder tussen ons seizoensmenu en de kaart. Beide vernieuwen elke zes weken, volgens wat de markt die week het mooist te bieden heeft.",
+    "eventsTeaserEyebrow": "Evenementen",
+    "eventsTeaserTitle": "Uw gezelschap, onze zaal",
+    "eventsTeaserBody": "Op dinsdag en woensdag ontvangen wij gezelschappen vanaf 15 personen. Het menu stellen wij samen rond uw wensen en uw budget.",
+    "eventsTeaserCta": "Evenementen bekijken",
+    "awardsTitle": "Erkend door",
+    "menuSwitchLabel": "Kies tussen menu en à la carte",
+    "menuSwitchFull": "Bekijk de volledige kaart"
+  },
+  "menu": {
+    "eyebrow": "Menu",
+    "title": "Het menu",
+    "intro": "Een seizoensmenu dat elke zes weken vernieuwt. Kies vier of vijf gangen, met of zonder wijnarrangement.",
+    "updatedPrefix": "Menu geldig vanaf",
+    "lunchTitle": "Lunchmenu",
+    "lunchBody": "Twee gangen volgens marktaanbod, op dinsdag tot vrijdag tussen 12.00 en 14.00 uur.",
+    "withWine": "met wijnarrangement",
+    "courses": "gangen",
+    "extrasTitle": "Supplementen",
+    "reserveCta": "Reserveer nu",
+    "withoutWine": "Zonder wijn",
+    "priceTableCaption": "Prijzen per persoon"
+  },
+  "carte": {
+    "eyebrow": "À la carte",
+    "title": "À la carte",
+    "intro": "Naast het menu kunt u ook à la carte eten. Onze kaart volgt dezelfde seizoenen en vernieuwt mee met het menu.",
+    "note": "Maximaal 3 verschillende hoofdgerechten per tafel."
+  },
+  "christmas": {
+    "eyebrow": "Kerst 2026",
+    "title": "Kerst bij NESTA",
+    "intro": "Twee manieren om de kerstdagen door te brengen: ons kerstmenu thuis op 24 december, of de kerstlunch bij ons aan tafel op 25 december.",
+    "takeoutBadge": "Take-out",
+    "dineinBadge": "Dine-in",
+    "pickupTitle": "Afhalen",
+    "orderByTitle": "Bestellen tot",
+    "seatingTitle": "Aan tafel",
+    "orderTakeout": "Bestel take-out 24/12",
+    "reserveLunch": "Reserveer lunch-in 25/12",
+    "practicalTitle": "Praktisch",
+    "questionsTitle": "Nog een vraag?",
+    "questionsBody": "Bel ons of stuur een mail. Wij helpen u graag verder met allergenen, aantallen of een wijnsuggestie."
+  },
+  "events": {
+    "eyebrow": "Evenementen",
+    "title": "Speciale momenten",
+    "intro": "NESTA organiseert regelmatig unieke evenementen, en stelt de volledige zaak ter beschikking voor uw eigen gezelschap.",
+    "upcomingTitle": "Op de agenda",
+    "upcomingIntro": "Volg ons via de socials voor de laatste updates.",
+    "privateTitle": "Privé-evenementen",
+    "privateLead": "Op dinsdag en woensdag ontvangen wij gezelschappen vanaf 15 personen.",
+    "privateBody": "Die dagen is de zaak exclusief voor u. Het menu schrijven wij op maat: u vertelt ons uw wensen en uw budget, wij stellen daarrond een menu samen. Van een driegangenlunch tot een walking dinner met aperitief op het terras.",
+    "menuBudgetTitle": "Menu op maat van uw budget",
+    "menuBudgetBody": "Er is geen vaste formule. Wij vertrekken van wat u in gedachten heeft: het aantal gangen, de wijnen, het moment van de dag. Daarrond stellen wij een voorstel op dat binnen uw budget past.",
+    "capacityTitle": "Capaciteit",
+    "capacityInside": "{n} personen binnen",
+    "capacityTerrace": "{n} zitplaatsen op het terras",
+    "capacityStanding": "meer dan {n} staande gasten",
+    "capacityExtra": "Ruime parking, een groene zone waar kinderen kunnen spelen en een aparte receptieruimte.",
+    "requestTitle": "Vraag uw datum aan",
+    "requestBody": "Laat ons weten wanneer, voor hoeveel personen en wat u in gedachten heeft. Wij komen binnen twee werkdagen bij u terug met een voorstel.",
+    "requestCta": "Evenement aanvragen",
+    "ideaTitle": "Zelf een idee?",
+    "ideaBody": "Denkt u aan een evenement waarin NESTA een rol kan spelen? Laat het ons gerust weten.",
+    "guestsLabel": "personen"
+  },
+  "boutique": {
+    "eyebrow": "Boutique",
+    "title": "De boutique",
+    "intro": "Design en lifestyle accessoires die originaliteit combineren met duurzaamheid. Een ruim aanbod van unieke artikels die van uw huis een warm nest maken.",
+    "noShopTitle": "Een vitrine, geen webshop",
+    "noShopBody": "U kunt hier niet online bestellen. Deze pagina laat u zien wat er in de winkel staat. Kom gerust langs tijdens de openingsuren van het restaurant, of maak een afspraak op {phone}. Dan nemen wij alle tijd voor u.",
+    "brandsTitle": "Merken",
+    "brandsIntro": "Een selectie van de huizen die wij in huis hebben.",
+    "categoriesTitle": "In de winkel",
+    "categoriesIntro": "Van servies tot haardvuren: dit vindt u bij ons terug.",
+    "visitTitle": "Kom langs",
+    "visitBody": "De boutique is open tijdens de openingsuren van het restaurant en verder op afspraak.",
+    "appointmentCta": "Maak een afspraak",
+    "giftTitle": "Cadeaubon",
+    "giftBody": "Een cadeaubon voor het restaurant of de boutique: te verkrijgen in de winkel of telefonisch.",
+    "priceFrom": "vanaf"
+  },
+  "jobs": {
+    "eyebrow": "Vacatures",
+    "title": "Werken bij NESTA",
+    "intro": "Een klein team, een open keuken en gasten die terugkomen. Wie bij NESTA werkt, werkt dicht bij Griet en Kayes, en dicht bij het bord.",
+    "openTitle": "Open vacatures",
+    "aboutTitle": "Wat u bij ons vindt",
+    "perks": [
+      "Een menu dat elke zes weken verandert, dus nooit routine",
+      "Vaste sluitingsdagen op zondag en maandag",
+      "Een klein team zonder hiërarchisch theater",
+      "Ruimte voor uw eigen ideeën op de kaart",
+      "Correcte verloning volgens ervaring, in loondienst"
+    ],
+    "applyTitle": "Solliciteren",
+    "applyBody": "Stuur uw CV en een korte motivatie naar {email}, of bel Griet op {phone}. Wij nodigen u graag uit voor een gesprek en een proefshift.",
+    "applyCta": "Solliciteer via e-mail",
+    "profileTitle": "Profiel",
+    "offerTitle": "Wat wij bieden",
+    "tasksTitle": "Takenpakket",
+    "startsTitle": "Startdatum",
+    "contractTitle": "Contract",
+    "hoursTitle": "Uren",
+    "viewVacancy": "Bekijk de vacature",
+    "backToJobs": "Alle vacatures",
+    "vacancySince": "Geplaatst"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Contact",
+    "intro": "Een vraag over een reservatie, een evenement of de boutique? Bel ons, mail ons of gebruik het formulier hieronder.",
+    "reserveNoteTitle": "Een tafel reserveren?",
+    "reserveNoteBody": "Dat gaat het snelst via ons online reservatiesysteem.",
+    "formTitle": "Stuur ons een bericht",
+    "parkingTitle": "Parking",
+    "parkingBody": "Ruime eigen parking voor de zaak.",
+    "form": {
+      "name": "Naam",
+      "email": "E-mailadres",
+      "phone": "Telefoon",
+      "phoneOptional": "Telefoon (optioneel)",
+      "subject": "Onderwerp",
+      "subjectOptions": {
+        "reservation": "Reservatie",
+        "event": "Evenement of groep",
+        "boutique": "Boutique",
+        "job": "Sollicitatie",
+        "other": "Iets anders"
+      },
+      "guests": "Aantal personen",
+      "date": "Gewenste datum",
+      "message": "Uw bericht",
+      "consent": "Ik ga ermee akkoord dat NESTA mijn gegevens gebruikt om deze vraag te beantwoorden.",
+      "submit": "Verstuur bericht",
+      "sending": "Versturen…",
+      "successTitle": "Bericht verstuurd",
+      "successBody": "Bedankt. Wij komen binnen twee werkdagen bij u terug.",
+      "errorTitle": "Er ging iets mis",
+      "errorBody": "Uw bericht kon niet verstuurd worden. Probeer het opnieuw of bel ons op {phone}.",
+      "required": "Dit veld is verplicht",
+      "invalidEmail": "Vul een geldig e-mailadres in",
+      "tooShort": "Graag iets meer uitleg",
+      "spam": "Uw bericht werd als spam gemarkeerd. Bel ons op {phone}.",
+      "rateLimited": "U verstuurde net al een bericht. Probeer het binnen enkele minuten opnieuw.",
+      "antiSpamNote": "Dit formulier is beveiligd tegen spam."
+    }
+  },
+  "reserve": {
+    "eyebrow": "Reserveren",
+    "title": "Reserveer uw tafel",
+    "intro": "Kies uw dag, uur en aantal personen. U ontvangt onmiddellijk een bevestiging per e-mail.",
+    "widgetFallbackTitle": "Reservatiemodule laadt niet?",
+    "widgetFallbackBody": "Open het reservatieformulier in een nieuw venster, of bel ons op {phone}.",
+    "widgetFallbackCta": "Open reservatiepagina",
+    "groupsTitle": "Vanaf 15 personen",
+    "groupsBody": "Voor grotere gezelschappen werken wij met een menu op maat. Neem contact met ons op, ook op dinsdag en woensdag.",
+    "groupsCta": "Groep aanvragen",
+    "byPhoneTitle": "Liever telefonisch",
+    "byPhoneBody": "Bel ons tijdens de openingsuren op {phone}."
+  },
+  "reviews": {
+    "eyebrow": "Beoordelingen",
+    "title": "Wat onze gasten zeggen",
+    "ratingLine": "{rating} van 5, op basis van {count} Google-beoordelingen",
+    "sourceGoogle": "Google-beoordeling",
+    "leaveTitle": "Bij ons gegeten?",
+    "leaveBody": "Een beoordeling op Google helpt ons enorm, en helpt de volgende gast kiezen. Het duurt een halve minuut.",
+    "leaveCta": "Laat een Google-review achter",
+    "allCta": "Alle beoordelingen op Google",
+    "unavailable": "De beoordelingen kunnen momenteel niet geladen worden. Bekijk ze rechtstreeks op Google."
+  },
+  "newsletter": {
+    "eyebrow": "Nieuwsbrief",
+    "title": "Blijf op de hoogte",
+    "body": "Een paar keer per jaar een mail: het nieuwe menu, een Cena Italiana of de kerstkaart. Niets meer.",
+    "placeholder": "uw@e-mailadres.be",
+    "namePlaceholder": "Naam (optioneel)",
+    "submit": "Inschrijven",
+    "sending": "Inschrijven…",
+    "successTitle": "Bijna klaar",
+    "successBody": "Wij stuurden u een e-mail om uw inschrijving te bevestigen.",
+    "error": "Inschrijven lukte niet. Probeer het later opnieuw.",
+    "invalidEmail": "Vul een geldig e-mailadres in",
+    "alreadySubscribed": "Dit adres is al ingeschreven.",
+    "consent": "U kunt zich met één klik uitschrijven. Wij delen uw adres met niemand.",
+    "languageLabel": "Taal van de nieuwsbrief"
+  },
+  "footer": {
+    "info": "Informatie",
+    "vat": "KBO",
+    "terms": "Algemene voorwaarden",
+    "privacy": "Privacy- en cookiebeleid",
+    "rights": "Alle rechten voorbehouden",
+    "followUs": "Volg ons",
+    "navTitle": "Ontdek",
+    "builtBy": "Website door"
+  },
+  "notFound": {
+    "title": "Deze pagina bestaat niet",
+    "body": "De pagina die u zocht is verplaatst of bestaat niet meer."
+  }
+}
