@@ -11,6 +11,16 @@ const nextConfig = {
     minimumCacheTTL: 31536000,
   },
   poweredByHeader: false,
+  async redirects() {
+    return [
+      // The carte now lives in the switch on /menu, so its old page redirects
+      // there. Both the locale-prefixed path and the bare one from the previous
+      // site are covered; the bare one arrives here after the middleware has
+      // added a locale.
+      { source: "/:locale(nl|fr|en)/a-la-carte", destination: "/:locale/menu", permanent: true },
+      { source: "/a-la-carte", destination: "/nl/menu", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

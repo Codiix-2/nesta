@@ -4,7 +4,7 @@
   "private": true,
   "description": "NESTA, fine dining & lifestyle in Sint-Pieters-Leeuw",
   "engines": {
-    "node": ">=18.18"
+    "node": ">=20.19.0"
   },
   "scripts": {
     "dev": "next dev",

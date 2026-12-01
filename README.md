@@ -19,7 +19,26 @@ npm run format         # Prettier
 npm run format:check   # Prettier, read-only
 ```
 
-Requires Node 18.18 or newer (`.nvmrc` pins 22).
+### Node version
+
+**Node 22 (or 24). Node 18 and early Node 20 will not build.**
+
+Tailwind v4 ships `@tailwindcss/node` as CommonJS, and it `require()`s
+`magic-string`, which has been ESM-only since v1. Calling `require()` on an ESM
+module only works from Node 20.19 and 22.12 onward; on anything older the build
+dies with:
+
+```
+Error [ERR_REQUIRE_ESM]: require() of ES Module .../magic-string/dist/index.mjs not supported
+    at Object.<anonymous> (.../@tailwindcss/postcss/dist/index.js)
+```
+
+The error names `next/font` and `src/app/layout.jsx`, which is misleading: the
+fault is in the CSS pipeline, not the fonts.
+
+`engines` is set to `>=20.19.0`, and `.nvmrc` and `.node-version` both pin
+22.20.0. Hosting panels that offer a Node version picker need it set there too,
+because they do not all read those files.
 
 ---
 
@@ -279,13 +298,33 @@ for(const [l,o] of d.slice(1)){const k=keys(o);
 
 ## Deploy
 
-Vercel is the straightforward target (`next/image` optimization and the
-middleware work with no configuration). Set the environment variables from
-`.env.example` in the project settings, point the apex and `www` records at it,
-and keep `www.nesta.style` as the canonical host to match
-`NEXT_PUBLIC_SITE_URL`.
+### This app needs a Node server
 
-Any Node host works too, with `npm run build && npm start`.
+It is not a static site. Three things require a running server:
+
+| Feature | Why |
+| --- | --- |
+| `middleware.js` | Locale detection and redirect on every request |
+| `/api/contact`, `/api/newsletter` | Form handling |
+| `next/image` | On-demand AVIF/WebP resizing |
+
+So the host must run `next start` (or an equivalent Node process), not just
+serve a folder. On a host that only serves static files, the language redirect,
+both forms and the image optimization all stop working.
+
+### Vercel
+
+The straightforward target: `next/image` and the middleware work with no
+configuration. Set the environment variables from `.env.example` in the project
+settings, point the apex and `www` records at it, and keep `www.nesta.style` as
+the canonical host to match `NEXT_PUBLIC_SITE_URL`.
+
+### Any other Node host
+
+`npm ci && npm run build && npm start`, with **Node 22 or 24** selected in the
+hosting panel (see the Node version section above) and the environment variables
+set there. Make sure the process is kept alive and proxied to port 3000, or to
+whatever `PORT` the host provides.
 
 After the first deploy:
 
