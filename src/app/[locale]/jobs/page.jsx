@@ -92,21 +92,17 @@ export default async function JobsPage({ params }) {
         </div>
       </section>
 
-      {/* Why here */}
-      <section className="section bg-ink">
+      {/* Why here. On bone rather than ink: a black slab at the foot of a
+          short page made the whole thing feel heavier than the job. */}
+      <section className="section bg-bone">
         <div className="shell grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-16">
           <div>
-            <SectionHeading
-              eyebrow={dict.jobs.eyebrow}
-              title={dict.jobs.aboutTitle}
-              as="h2"
-              tone="dark"
-            />
+            <SectionHeading eyebrow={dict.jobs.eyebrow} title={dict.jobs.aboutTitle} as="h2" />
             <ul className="mt-7 space-y-3">
               {dict.jobs.perks.map((perk) => (
                 <li
                   key={perk}
-                  className="text-sand/85 flex items-start gap-3 text-sm leading-relaxed"
+                  className="text-charcoal flex items-start gap-3 text-sm leading-relaxed"
                 >
                   <Icon
                     name="check"
@@ -119,7 +115,7 @@ export default async function JobsPage({ params }) {
               ))}
             </ul>
 
-            <p className="text-sand/70 mt-8 text-sm leading-relaxed">
+            <p className="text-slate mt-8 text-sm leading-relaxed">
               {dict.jobs.applyBody
                 .replace("{email}", site.email)
                 .replace("{phone}", site.phone.display)}

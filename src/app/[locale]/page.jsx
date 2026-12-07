@@ -49,7 +49,7 @@ export default async function HomePage({ params }) {
               title={dict.home.welcomeTitle}
               as="h2"
             />
-            <div className="text-slate mt-6 space-y-4 text-[0.9375rem] leading-relaxed">
+            <div className="text-slate mt-6 space-y-4 text-base leading-[1.85]">
               {dict.home.welcomeBody.map((paragraph, index) => (
                 <Reveal as="p" key={index} delay={index * 70}>
                   {paragraph}
@@ -100,7 +100,10 @@ export default async function HomePage({ params }) {
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover transition-transform duration-[1.4s] ease-[var(--ease-luxe)] group-hover:scale-[1.04]"
               />
-              <div className="scrim-soft absolute inset-0" />
+              {/* The stronger of the two scrims. These panels carry a full
+                  paragraph, not just a title, and the soft wash left it sitting
+                  over faces and flowers at barely readable contrast. */}
+              <div className="scrim-bottom absolute inset-0" />
               <div className="relative z-10 p-7 sm:p-10 lg:p-14">
                 <h2 className="display-md text-white">{panel.title}</h2>
                 <span className="rule-gold mt-4 block" />
@@ -142,7 +145,11 @@ export default async function HomePage({ params }) {
           fill
           loading="lazy"
           sizes="100vw"
-          className="object-cover opacity-30"
+          className="object-cover opacity-45"
+        />
+        <div
+          aria-hidden="true"
+          className="from-ink/95 via-ink/80 to-ink/35 absolute inset-0 bg-gradient-to-r"
         />
         <div className="shell section relative z-10">
           <div className="max-w-2xl">

@@ -68,12 +68,12 @@ export default async function ReservePage({ params }) {
               </Link>
             </div>
 
-            <div className="card-dark p-6">
-              <h2 className="eyebrow eyebrow-on-dark flex items-center gap-2">
+            <div className="border-gold/45 bg-cream border p-6">
+              <h2 className="eyebrow flex items-center gap-2">
                 <Icon name="phone" size={16} className="text-gold" />
                 {dict.reserve.byPhoneTitle}
               </h2>
-              <p className="text-sand/80 mt-3 text-sm">
+              <p className="text-slate mt-3 text-sm">
                 {dict.reserve.byPhoneBody.replace("{phone}", site.phone.display)}
               </p>
               <a href={site.phone.href} className="btn btn-gold mt-5 w-full">

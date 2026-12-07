@@ -36,9 +36,12 @@ function OfferCard({ offer, locale, dict }) {
     <article id={offer.id} className="border-sand/70 flex h-full flex-col border bg-white">
       <header className="border-sand/60 border-b px-6 py-7 sm:px-9 sm:py-9">
         <div className="flex flex-wrap items-center gap-3">
+          {/* The two offers are told apart by the badge, filled for the one
+              at our table and outlined for the one you take home. Neither is
+              black: a black chip beside a gold one read as a price sticker. */}
           <span
             className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-[0.625rem] font-bold tracking-[0.18em] uppercase ${
-              takeout ? "bg-ink text-cream" : "bg-gold text-white"
+              takeout ? "border-gold/60 text-gold-deep bg-cream border" : "bg-gold text-white"
             }`}
           >
             <Icon name={takeout ? "bag" : "plate"} size={13} />
@@ -112,7 +115,7 @@ function OfferCard({ offer, locale, dict }) {
           href={href}
           target="_blank"
           rel="noreferrer noopener"
-          className={`btn mt-7 w-full ${takeout ? "btn-dark" : "btn-gold"}`}
+          className="btn btn-gold mt-7 w-full"
         >
           {ctaLabel}
           <Icon name="arrowUpRight" size={14} />

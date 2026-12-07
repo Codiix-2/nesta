@@ -13,11 +13,17 @@ import { site } from "@/lib/site";
 /**
  * The header.
  *
- * Two states: transparent over the home hero, and solid once scrolled (or on
- * every other page, which has no hero behind it). The reservation button is the
- * one element present in both states and at every width, on mobile it sits in
- * the bar itself rather than inside the drawer, because booking a table is what
- * nine out of ten visitors came to do and it should never be two taps away.
+ * Two states: transparent over the home hero, and solid white once scrolled (or
+ * on every other page, which has no hero behind it).
+ *
+ * Solid means opaque white, not a translucent wash. At 85% over paper the bone
+ * page headers scrolling underneath tinted the bar grey, so it never read as
+ * the clean white it was meant to be.
+ *
+ * The reservation button is the one element present in both states and at every
+ * width, on mobile it sits in the bar itself rather than inside the drawer,
+ * because booking a table is what nine out of ten visitors came to do and it
+ * should never be two taps away.
  */
 export default function Header({ locale, dict, nav }) {
   const pathname = usePathname();
@@ -63,9 +69,7 @@ export default function Header({ locale, dict, nav }) {
 
       <header
         className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,border-color] duration-500 ${
-          solid
-            ? "border-sand/70 bg-paper/95 supports-[backdrop-filter]:bg-paper/85 border-b backdrop-blur-md"
-            : "border-b border-white/10 bg-transparent"
+          solid ? "border-sand/70 border-b bg-white" : "border-b border-white/10 bg-transparent"
         }`}
       >
         <div className="shell flex h-[var(--header-h)] items-center justify-between gap-3">

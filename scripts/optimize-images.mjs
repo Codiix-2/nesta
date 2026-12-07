@@ -33,6 +33,39 @@ const OUT = "public/images";
 /** Longest edge we ever need: 2x a 1200px content column. */
 const MAX_EDGE = 2400;
 
+/**
+ * The photographs that are painted full-bleed: the page heroes and the two
+ * split panels on the home page.
+ *
+ * Every source we were given is 1280px wide. A full-bleed box on a 1512px
+ * retina laptop has to be painted at 3024 device pixels, and on a 27" screen at
+ * well over 5000, so the browser is left enlarging a 1280px picture by two to
+ * four times with its own filter. That is what reads as pixelation, and it is
+ * the single worst thing on the site visually.
+ *
+ * The detail is gone and nothing brings it back. What we can do is stop the
+ * browser from doing the enlarging: these are resampled once, offline, with
+ * lanczos3 and a light unsharp pass, so next/image has a 2400px master to serve
+ * and the browser is left with a small step rather than a large one. Compared
+ * side by side at the size a hero is actually painted, the difference is clear.
+ *
+ * Only these files get it. Enlarging a photograph that is never shown wider
+ * than half a column spends bytes on nothing.
+ *
+ * The real fix is higher-resolution originals from the photographer. Drop them
+ * into assets/originals/ under the same names and re-run; anything already big
+ * enough skips this step on its own.
+ */
+const FULL_BLEED = new Set([
+  "brand/boutique",
+  "brand/restaurant-zaal",
+  "dishes/nesta-13",
+  "dishes/nesta-25",
+  "dishes/nesta-28",
+  "dishes/nesta-32",
+  "dishes/tt-nesta-20",
+]);
+
 async function* walk(dir) {
   for (const entry of await readdir(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
@@ -65,17 +98,23 @@ for await (const file of walk(SRC)) {
   const keepPng = /\.png$/i.test(file) && meta.hasAlpha;
   const ext = keepPng ? "png" : "jpg";
   const out = path.join(outDir, `${slug(file)}.${ext}`);
-  const tooBig = Math.max(meta.width ?? 0, meta.height ?? 0) > MAX_EDGE;
+  const longestEdge = Math.max(meta.width ?? 0, meta.height ?? 0);
+  const tooBig = longestEdge > MAX_EDGE;
   const transcode = /\.png$/i.test(file) && !meta.hasAlpha;
+  const enlarge = !tooBig && longestEdge < MAX_EDGE && FULL_BLEED.has(path.join(rel, slug(file)));
 
-  if (tooBig || transcode) {
-    const pipe = sharp(file).rotate().resize({
+  if (tooBig || transcode || enlarge) {
+    let pipe = sharp(file).rotate().resize({
       width: MAX_EDGE,
       height: MAX_EDGE,
       fit: "inside",
-      withoutEnlargement: true,
+      withoutEnlargement: !enlarge,
       kernel: "lanczos3",
     });
+    // Resampling upwards always softens. The unsharp pass puts back the edge
+    // definition it costs, and nothing more: pushed any harder it starts
+    // drawing halos around the plate rims.
+    if (enlarge) pipe = pipe.sharpen({ sigma: 0.8, m1: 0.6, m2: 0.9 });
     await (
       keepPng
         ? pipe.png({ compressionLevel: 9 })
@@ -98,7 +137,13 @@ for await (const file of walk(SRC)) {
   rows.push([
     path.join(rel, path.basename(out)),
     `${meta.width}x${meta.height}`,
-    tooBig ? `resized to ${MAX_EDGE}px` : transcode ? "PNG photo -> JPEG" : "lossless copy",
+    tooBig
+      ? `resized to ${MAX_EDGE}px`
+      : enlarge
+        ? `enlarged to ${MAX_EDGE}px (full-bleed)`
+        : transcode
+          ? "PNG photo -> JPEG"
+          : "lossless copy",
     `${(master / 1024).toFixed(0)} kB`,
     `${(avif.length / 1024).toFixed(0)} kB`,
   ]);

@@ -36,21 +36,28 @@ export default async function ContactPage({ params }) {
         <div className="shell grid gap-10 lg:grid-cols-[1fr_1.15fr] lg:gap-16">
           {/* Details ------------------------------------------------------ */}
           <div className="space-y-4">
-            {/* Booking is not a contact-form job, point at the widget first. */}
-            {/* Booking is the fastest route, so it leads, but as a quiet block
-                rather than a dark panel with a full-width button: at this size
-                that reads as a banner dropped into the column. */}
-            <Reveal className="border-gold border-t pt-7">
-              <p className="eyebrow">{dict.nav.reserve}</p>
-              <h2 className="font-display text-ink mt-2 text-2xl">
-                {dict.contact.reserveNoteTitle}
-              </h2>
-              <p className="text-slate mt-2 text-sm leading-relaxed">
+            {/* Booking is not a contact-form job, point at the widget first.
+                It is also the single thing most visitors came for, so it is the
+                one block on the page carrying weight: a warm cream ground, a
+                gold hairline and a real button, rather than a text link that
+                disappears between the info cards. Light, not dark: the lift
+                comes from the ground and the rule, not from a black panel. */}
+            <Reveal className="border-gold/55 bg-cream shadow-lift border p-6 sm:p-8">
+              <p className="eyebrow flex items-center gap-2">
+                <Icon name="calendar" size={14} className="text-gold" />
+                {dict.nav.reserve}
+              </p>
+              <h2 className="display-md text-ink mt-3">{dict.contact.reserveNoteTitle}</h2>
+              <span className="rule-gold mt-4 block" />
+              <p className="text-slate mt-4 text-sm leading-relaxed">
                 {dict.contact.reserveNoteBody}
               </p>
-              <Link href={localePath(locale, RESERVE_HREF)} className="link-gold mt-4">
+              <Link
+                href={localePath(locale, RESERVE_HREF)}
+                className="btn btn-gold mt-6 w-full sm:w-auto"
+              >
                 {dict.common.reserveTable}
-                <Icon name="arrowRight" size={13} />
+                <Icon name="arrowRight" size={14} />
               </Link>
             </Reveal>
 
