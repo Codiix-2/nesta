@@ -326,15 +326,6 @@
     background-color: var(--color-gold-deep);
   }
 
-  .btn-dark {
-    background-color: var(--color-ink);
-    color: var(--color-cream);
-  }
-
-  .btn-dark:hover:not(:disabled) {
-    background-color: var(--color-charcoal);
-  }
-
   /* Outline on a light ground. */
   .btn-outline {
     border-color: rgb(61 58 57 / 0.3);
@@ -407,12 +398,6 @@
   .card {
     background-color: #fff;
     border: 1px solid rgb(219 205 196 / 0.55);
-  }
-
-  .card-dark {
-    background-color: var(--color-ink);
-    border: 1px solid rgb(177 153 85 / 0.18);
-    color: var(--color-bone);
   }
 
   /* The borderless alternative, used wherever a box was only there to group:
@@ -514,15 +499,6 @@
       rgb(26 24 23 / 0.62) 32%,
       rgb(26 24 23 / 0.22) 62%,
       rgb(26 24 23 / 0.32) 100%
-    );
-  }
-
-  .scrim-soft {
-    background: linear-gradient(
-      to top,
-      rgb(26 24 23 / 0.72) 0%,
-      rgb(26 24 23 / 0.18) 70%,
-      rgb(26 24 23 / 0.28) 100%
     );
   }
 

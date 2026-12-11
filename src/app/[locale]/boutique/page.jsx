@@ -31,14 +31,18 @@ export default async function BoutiquePage({ params }) {
       />
 
       {/* The webshop is gone, say so plainly and immediately, so nobody hunts
-          for an "add to cart" that will never appear. */}
-      <section className="bg-ink">
+          for an "add to cart" that will never appear.
+
+          A light band rather than a black one: this is practical information,
+          not a warning, and a dark slab directly under the photograph cut the
+          page in two. The gold hairlines are enough to set it apart. */}
+      <section className="border-gold/35 bg-cream border-y">
         <div className="shell py-8 sm:py-10">
           <Reveal className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
             <Icon name="bag" size={26} className="text-gold shrink-0" />
             <div className="flex-1">
-              <h2 className="font-display text-bone text-xl">{dict.boutique.noShopTitle}</h2>
-              <p className="text-sand/75 mt-1.5 max-w-3xl text-sm leading-relaxed">
+              <h2 className="font-display text-ink text-xl">{dict.boutique.noShopTitle}</h2>
+              <p className="text-slate mt-1.5 max-w-3xl text-sm leading-relaxed">
                 {dict.boutique.noShopBody.replace("{phone}", site.phone.display)}
               </p>
             </div>
@@ -115,9 +119,16 @@ export default async function BoutiquePage({ params }) {
             lede={dict.boutique.categoriesIntro}
           />
 
-          <div className="mt-14 grid gap-x-10 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Columns rather than a grid. The lists run from two items to ten,
+              and a grid aligns every row to its tallest cell, which left holes
+              big enough to read as a mistake. Columns balance themselves. */}
+          <div className="mt-14 gap-x-10 sm:columns-2 lg:columns-3">
             {boutique.categories.map((category, index) => (
-              <Reveal key={category.id} delay={index * 70} className="border-sand/70 border-t pt-7">
+              <Reveal
+                key={category.id}
+                delay={index * 70}
+                className="border-sand/70 mb-12 break-inside-avoid border-t pt-7"
+              >
                 <h3 className="font-display text-ink text-xl">{pick(category.title, locale)}</h3>
                 <span className="rule-gold mt-3 block" />
                 <ul className="text-slate mt-4 space-y-1.5 text-sm">

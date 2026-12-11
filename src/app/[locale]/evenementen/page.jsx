@@ -171,12 +171,15 @@ export default async function EventsPage({ params }) {
 
             {/* Request panel */}
             <Reveal delay={200} className="lg:sticky lg:top-[calc(var(--header-h)+2rem)]">
-              <div className="card-dark p-7 sm:p-9">
-                <h3 className="display-md text-bone">{dict.events.requestTitle}</h3>
+              {/* The request panel used to be a black box, which sat on the
+                  page as a heavy block and pulled the eye away from the copy
+                  it belongs to. It carries the same weight here on a warm
+                  cream ground with a gold hairline: lighter, and closer to the
+                  rest of the house style. */}
+              <div className="border-gold/45 bg-cream shadow-lift border p-7 sm:p-9">
+                <h3 className="display-md text-ink">{dict.events.requestTitle}</h3>
                 <span className="rule-gold mt-4 block" />
-                <p className="text-sand/80 mt-4 text-sm leading-relaxed">
-                  {dict.events.requestBody}
-                </p>
+                <p className="text-slate mt-4 text-sm leading-relaxed">{dict.events.requestBody}</p>
 
                 <Link
                   href={`${localePath(locale, "/contact")}?subject=event`}
@@ -186,18 +189,18 @@ export default async function EventsPage({ params }) {
                 </Link>
 
                 <div className="mt-4 grid gap-2 sm:grid-cols-2">
-                  <a href={site.phone.href} className="btn btn-ghost w-full">
+                  <a href={site.phone.href} className="btn btn-outline w-full">
                     <Icon name="phone" size={14} />
                     {site.phone.display}
                   </a>
-                  <a href={`mailto:${site.email}`} className="btn btn-ghost w-full">
+                  <a href={`mailto:${site.email}`} className="btn btn-outline w-full">
                     <Icon name="mail" size={14} />
                     {dict.common.mailUs}
                   </a>
                 </div>
 
-                <p className="text-sand/70 mt-7 border-t border-white/10 pt-5 text-sm">
-                  <span className="font-display text-gold block text-lg">
+                <p className="border-sand/70 text-slate mt-7 border-t pt-5 text-sm">
+                  <span className="font-display text-gold-deep block text-lg">
                     {dict.events.ideaTitle}
                   </span>
                   {dict.events.ideaBody}
